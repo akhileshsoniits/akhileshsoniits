@@ -19,7 +19,7 @@ My focus is translating business requirements into secure, repeatable and mainta
 | **CI/CD & delivery** | Azure DevOps, YAML pipelines, Git, pull requests, approval gates, release automation |
 | **Security & governance** | Azure RBAC, Key Vault, network controls, DevSecOps practices |
 | **Automation & observability** | Bash, Linux, Azure CLI, Azure Monitor, Log Analytics, Application Insights |
-| **Containers & continuous learning** | Docker, ACR; Kubernetes/AKS fundamentals, Helm and GitOps exploration |
+| **Containers & continuous learning** | Docker fundamentals, ACR; Kubernetes/AKS fundamentals, Helm and GitOps exploration |
 
 ## My approach to delivery
 
@@ -33,8 +33,7 @@ I favor reusable IaC, reviewed changes, controlled environment promotion and mea
 | :--- | :--- |
 | [**Azure Terraform + Azure DevOps**](https://github.com/akhileshsoniits/azure-terraform-ado) | Infrastructure provisioning lab with network/compute modules and Azure Pipelines YAML. |
 | [**Azure Landing Zone — Terraform Lab**](https://github.com/akhileshsoniits/TF_Monolothic_Azure_LZ) | Module-based resource groups, networking, security and VM configuration. |
-| [**Cloud & DevOps Foundation**](https://github.com/akhileshsoniits/cloud-devops-foundation) | Azure services, architecture concepts and technical learning notes. |
-| [**GitHub Actions Practice**](https://github.com/akhileshsoniits/LearningGITHUBACTION) | A small workflow experiment for CI automation. |
+| [**Cloud & DevOps Foundation**](https://github.com/akhileshsoniits/cloud-devops-foundation) | Azure service catalog and architecture study notes; an attributed [upstream fork](https://github.com/SPSINGH3011/cloud-devops-foundation). |
 
 These repositories are personal labs and learning references, not claims of production-ready delivery. Review the individual READMEs and environment configuration before running any cloud example.
 
@@ -42,7 +41,7 @@ These repositories are personal labs and learning references, not claims of prod
 
 - Reusable Terraform modules and separated state for multi-environment deployments.
 - Azure DevOps infrastructure pipelines with validation, plan review and approval controls.
-- DevSecOps quality gates, scanning, container delivery and observability.
+- DevSecOps quality gates (SonarQube), image scanning (Trivy), container delivery and observability.
 - Azure platform governance and landing zone design principles.
 
 ---
